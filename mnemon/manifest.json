@@ -1,0 +1,47 @@
+{
+  "format": "mnemonpack",
+  "version": 1,
+  "scope": "full",
+  "exportedAt": "2026-12-05T10:06:56.712Z",
+  "source": {
+    "plugin": "dsh-mnemon",
+    "pluginVersion": "0.5.60"
+  },
+  "components": [
+    "runtime",
+    "documents",
+    "memory-spaces"
+  ],
+  "summary": [
+    {
+      "component": "runtime",
+      "files": 3,
+      "bytes": 29204,
+      "items": 22
+    },
+    {
+      "component": "documents",
+      "files": 31,
+      "bytes": 196485,
+      "items": 30
+    },
+    {
+      "component": "memory-spaces",
+      "files": 1,
+      "bytes": 35,
+      "items": 0
+    }
+  ],
+  "sync": {
+    "channel": "git",
+    "branch": "mnemon-sync",
+    "subdir": "mnemon/",
+    "pushedAt": "2026-12-05T10:06:56.712Z",
+    "machine": {
+      "id": "2bd45b79-7689-4eeb-99ee-061a485c2675",
+      "label": "WANGPC",
+      "createdAt": "2026-11-07T05:00:29.836Z"
+    },
+    "tombstones": []
+  }
+}
