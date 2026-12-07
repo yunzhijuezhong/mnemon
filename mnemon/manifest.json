@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-05T10:06:56.712Z",
+  "exportedAt": "2026-12-07T08:59:31.471Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.60"
+    "pluginVersion": "0.5.62"
   },
   "components": [
     "runtime",
@@ -16,32 +16,39 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 29204,
-      "items": 22
+      "bytes": 36374,
+      "items": 24
     },
     {
       "component": "documents",
-      "files": 31,
-      "bytes": 196485,
-      "items": 30
+      "files": 101,
+      "bytes": 636349,
+      "items": 100
     },
     {
       "component": "memory-spaces",
-      "files": 1,
-      "bytes": 35,
-      "items": 0
+      "files": 2,
+      "bytes": 94501,
+      "items": 1
     }
   ],
   "sync": {
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-05T10:06:56.712Z",
+    "pushedAt": "2026-12-07T08:59:31.471Z",
     "machine": {
-      "id": "2bd45b79-7689-4eeb-99ee-061a485c2675",
-      "label": "WANGPC",
-      "createdAt": "2026-11-07T05:00:29.836Z"
+      "id": "330acc60-b004-4655-a1c5-a09b2ea7c3e9",
+      "label": "lcy-PC",
+      "createdAt": "2026-12-07T08:21:03.235Z"
     },
-    "tombstones": []
+    "tombstones": [
+      {
+        "target": "user",
+        "contentHash": "f4cb36959f19ceaac6e31fb81d76c9b416c204768cd78c172af5521876459ef3",
+        "deletedAt": "2026-12-07T08:59:31.371Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      }
+    ]
   }
 }

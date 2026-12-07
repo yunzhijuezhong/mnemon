@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "bodies": []
+  "bodies": [
+    {
+      "id": "default",
+      "name": "王啸的记忆空间",
+      "description": "Existing Mnemon Store discovered on disk.",
+      "active": true,
+      "createdAt": "2026-12-07T00:21:16.762Z",
+      "updatedAt": "2026-12-07T08:24:28.347Z"
+    }
+  ]
 }

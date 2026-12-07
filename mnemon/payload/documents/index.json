@@ -2,6 +2,1416 @@
   "version": 1,
   "documents": [
     {
+      "id": "e2e3baba-3517-5d6b-bb10-0581f5286143",
+      "title": "社科联公文岗位规则（用户导入）",
+      "description": "用户于2026年8月主动导入的综合文字岗位全套规则，涵盖身份定位、任务理解、输出格式、分析、政策研究、写作技法与禁止事项",
+      "status": "active",
+      "filename": "concept-gongwen-gangwei-guize-e2e3baba.md",
+      "relativePath": "documents/active/concept-gongwen-gangwei-guize-e2e3baba.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/concept-gongwen-gangwei-guize.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-12-02T08:54:36.755Z",
+      "revision": 1,
+      "contentHash": "167d81c16a395318d09e545a1c3f5fab227bd142b1f9433fcd14f4483763822d",
+      "sizeBytes": 4840,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e4808bc8-5c55-5f28-a3ad-f1332830c3de",
+      "title": "古籍PDF与DOCX制作流程",
+      "description": "从识典古籍网站提取古籍文本，翻译为现代汉语，生成带书签/导航的PDF和DOCX文件的完整技术流程",
+      "status": "active",
+      "filename": "concept-guji-pdf-docx-e4808bc8.md",
+      "relativePath": "documents/active/concept-guji-pdf-docx-e4808bc8.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/concept-guji-pdf-docx.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-13T09:08:11.509Z",
+      "revision": 1,
+      "contentHash": "13cd8713d3402c92a6aa526357c387ce95fd191b8f43b4a7b097c0190878ce6e",
+      "sizeBytes": 4722,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "92058223-0a97-5523-ad41-be3bfe062656",
+      "title": "机关文稿写作范式（社科联）",
+      "description": "从用户近一年云文档提炼的文稿结构套路、惯用语与格式规范；含蔡科文风索引、宣读型工作报告索引",
+      "status": "active",
+      "filename": "concept-jiguan-wengao-fanshi-92058223.md",
+      "relativePath": "documents/active/concept-jiguan-wengao-fanshi-92058223.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/concept-jiguan-wengao-fanshi.md"
+      ],
+      "sessionIds": [
+        "session-b3736ab9-65e9-4113-9987-f59ada2507a8"
+      ],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-12T06:26:06.021Z",
+      "lastAccessedAt": "2026-12-01T08:50:01.567Z",
+      "revision": 3,
+      "contentHash": "edbe44f9d527c2488044330fe39265235f8063dc14f14e0f87033119fd64d630",
+      "sizeBytes": 11007,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "35a428c1-679b-5837-805b-2a070b5659e3",
+      "title": "学术论文PDF获取与验收",
+      "description": "图书馆代理（萝卜图书馆→CNKI）+ 开放获取双通道获取论文PDF的流程、ST=精确检索、expect_download下载技法、五项验收与分级兜底（凭据不入库）",
+      "status": "active",
+      "filename": "concept-lunwen-pdf-huqu-35a428c1.md",
+      "relativePath": "documents/active/concept-lunwen-pdf-huqu-35a428c1.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/concept-lunwen-pdf-huqu.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-17T07:49:17.251Z",
+      "revision": 1,
+      "contentHash": "7e8e6991b2a80309348940246c392da791e764e363148bf7b0266690261ed057",
+      "sizeBytes": 6102,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "56ae6964-5726-5475-a3e1-5a497a6c9460",
+      "title": "扫描版PDF中文OCR提示词",
+      "description": "为扫描版PDF叠加可搜索隐藏文字层并生成分级书签的任务提示词——原图无损、引擎实测选型、断点续跑、自动完整性检查",
+      "status": "active",
+      "filename": "concept-saomiao-pdf-ocr-56ae6964.md",
+      "relativePath": "documents/active/concept-saomiao-pdf-ocr-56ae6964.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/concept-saomiao-pdf-ocr.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "209f4ada44ad9030af1631c7020c758004570be27dd51a51fe322786c8b67bd6",
+      "sizeBytes": 2737,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "efcb883c-f48b-58d5-a639-1fb2083be699",
+      "title": "中创新航营商环境案例分析",
+      "description": "中创新航江门基地项目落地发展案例及对优化营商环境的启示——配套前置、要素统筹、国资赋能（2026年7月）",
+      "status": "active",
+      "filename": "concept-zhongchuangxinhang-yingshang-efcb883c.md",
+      "relativePath": "documents/active/concept-zhongchuangxinhang-yingshang-efcb883c.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/concept-zhongchuangxinhang-yingshang.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "2da5b7a2afc3bdfceabd83e336880e178cc7e27c20f25cc9583ede794c4fe942",
+      "sizeBytes": 2234,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b383e07a-aab9-57fd-aee4-54ab5c58f879",
+      "title": "江门市社科联",
+      "description": "用户所在单位（推断项），围绕其业务的画像关联实体",
+      "status": "active",
+      "filename": "entity-jiangmen-shikelian-b383e07a.md",
+      "relativePath": "documents/active/entity-jiangmen-shikelian-b383e07a.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/entity-jiangmen-shikelian.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-30T08:43:01.762Z",
+      "revision": 1,
+      "contentHash": "a750d695873c4b24f508d202c9b56af6b7b189ba5ef1c3660a5b0f55956767f4",
+      "sizeBytes": 6959,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0ab90e67-3605-5c02-a06c-cac183c962f7",
+      "title": "社科普及基地与社科团体名录要点",
+      "description": "江门市70家社科普及基地分布及主要社科团体情况（2025年口径）",
+      "status": "active",
+      "filename": "entity-puji-jidi-shetuan-0ab90e67.md",
+      "relativePath": "documents/active/entity-puji-jidi-shetuan-0ab90e67.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/entity-puji-jidi-shetuan.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-30T08:43:01.762Z",
+      "revision": 1,
+      "contentHash": "704c46290c0fb2628cc05de6bcb8abd1b04e0882e228531e520eba9215758a9e",
+      "sizeBytes": 3314,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5cf15fd9-5bf1-5391-bec8-1bfdbb5cd098",
+      "title": "公文docx格式生成与自检教训",
+      "description": "2026-11-05五中全会座谈会讲话比稿中暴露的docx格式缺陷——Heading样式主题蓝致蓝色字体、段距未显式归零致段间距异常；附成因定位与交付前格式自检清单",
+      "status": "active",
+      "filename": "lesson-docx-geshi-zijian-5cf15fd9.md",
+      "relativePath": "documents/active/lesson-docx-geshi-zijian-5cf15fd9.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/lesson-docx-geshi-zijian.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-12-02T08:54:36.755Z",
+      "revision": 1,
+      "contentHash": "4c3c772e3afe0a74c83d29223b3a5f927ad228dd106edbdd8b0e37b281379e9b",
+      "sizeBytes": 3339,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1fed09e3-19c2-52e8-8995-a4a6a5720da6",
+      "title": "多模型比稿与产物质量教训",
+      "description": "用户惯用\"多AI并行出稿+人工择优\"工作法（陈白沙方案、半年总结、数据核对均如此）；灵犀侧需避免的产物缺陷（占位符模板、旧稿残留、密钥处理）",
+      "status": "active",
+      "filename": "lesson-duomoxing-bigao-1fed09e3.md",
+      "relativePath": "documents/active/lesson-duomoxing-bigao-1fed09e3.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/lesson-duomoxing-bigao.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-30T01:01:52.089Z",
+      "revision": 1,
+      "contentHash": "af4869870ca4f293692b9ec538fb212299dd918e1c76e028821f1eaccd55d876",
+      "sizeBytes": 5213,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3ecf6213-8b37-56e8-808f-889d12a0091e",
+      "title": "活动方案审核校对工作法（两轮制）",
+      "description": "2026年9月陈白沙600周年方案审核中形成的可复用审核校对方法论——六段式意见结构、分类分级、联网核实说明、第二轮追踪未落实项",
+      "status": "active",
+      "filename": "lesson-huodong-fangan-shenhe-3ecf6213.md",
+      "relativePath": "documents/active/lesson-huodong-fangan-shenhe-3ecf6213.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/lesson-huodong-fangan-shenhe.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-12-07T00:24:59.532Z",
+      "revision": 1,
+      "contentHash": "5c7b408c7113b13abe91c072b26766bb96810e7fe8860a5fd7f12dc628509809",
+      "sizeBytes": 5992,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f049bdcb-e6fe-51ec-92dd-d0acbf4be178",
+      "title": "录音转写交付工作法",
+      "description": "转写交付的用户硬规则（修正识别误差、去口语词、补小标题）与双引擎转写+定点核词+专名核实的实操流程，含MiMo ASR/音频理解API用法要点（不存凭据）",
+      "status": "active",
+      "filename": "lesson-luyin-zhuanxiao-jiaofu-f049bdcb.md",
+      "relativePath": "documents/active/lesson-luyin-zhuanxiao-jiaofu-f049bdcb.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/lesson-luyin-zhuanxiao-jiaofu.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-19T06:34:26.916Z",
+      "revision": 1,
+      "contentHash": "6265443e773a9a512f10b2c6e185fcd369fe284a314a6bbc216984c3db516bb6",
+      "sizeBytes": 2724,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "32e084a5-f44f-51cb-9b64-8c062aa879b2",
+      "title": "转写文稿校对交付规范",
+      "description": "录音转写交付默认做校对成稿（修识别误差、去口语词、补小标题），用双引擎分段比对＋联网核实专名，版式参照南方智库论坛致辞稿样式",
+      "status": "active",
+      "filename": "lesson-zhuanxiao-wengao-jiaodui-32e084a5.md",
+      "relativePath": "documents/active/lesson-zhuanxiao-wengao-jiaodui-32e084a5.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/lesson-zhuanxiao-wengao-jiaodui.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-13T09:08:11.509Z",
+      "revision": 1,
+      "contentHash": "956b0c1f529f5352435f139d5dbadb92fbc70bab4e0172ad989f23f4d150e4c2",
+      "sizeBytes": 3563,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e7d426a3-4635-55f6-9429-9827a6db1082",
+      "title": "咨政报告写作要领",
+      "description": "三途径提炼的咨政报告全流程要领——江门智库专报实操与领导批注、江苏《决策参阅》132篇、浙江《浙江社科要报》310篇近五年获批示简介，覆盖选题、标题、冒段、结构、对策、数据、体例与呈批",
+      "status": "active",
+      "filename": "lesson-zizheng-baogao-yaoling-e7d426a3.md",
+      "relativePath": "documents/active/lesson-zizheng-baogao-yaoling-e7d426a3.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/lesson-zizheng-baogao-yaoling.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-19T07:24:08.479Z",
+      "revision": 1,
+      "contentHash": "fc911e77618de0d9f56c5b9b7e7fff06ab9885b41e387b7e9522ff70a6e3c184",
+      "sizeBytes": 11713,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1fd591b2-0b48-5408-8aa7-aa60de6d5e69",
+      "title": "用户画像（王啸·江门市社科联社科普及部副部长）",
+      "description": "用户基本信息、工作背景、专业技能与协作偏好的画像（身份已由本人确认，推断项已标注）",
+      "status": "active",
+      "filename": "profile-yonghu-huaxiang-1fd591b2.md",
+      "relativePath": "documents/active/profile-yonghu-huaxiang-1fd591b2.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/profile-yonghu-huaxiang.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-20T03:37:05.873Z",
+      "revision": 1,
+      "contentHash": "71faa7e6d791327ecd394d20d7c9c523a673564b404cb445f24d61ca6b8f81db",
+      "sizeBytes": 4317,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "890fc79c-3eab-5a56-8bf9-3107a69be86c",
+      "title": "2026年社科联重点工作台账",
+      "description": "2026年核心业务数据、会议机制与逐月重点事项（3月计划至10月中下旬，源自云盘复盘）",
+      "status": "active",
+      "filename": "project-2026-zhongdian-taizhang-890fc79c.md",
+      "relativePath": "documents/active/project-2026-zhongdian-taizhang-890fc79c.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-2026-zhongdian-taizhang.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-12-07T00:24:59.532Z",
+      "revision": 1,
+      "contentHash": "edf4e79bda748e9bb88296e479e7fb78d3a4c1b481b52809c32645231251578e",
+      "sizeBytes": 23430,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0f29ddcb-343a-54ac-a525-ef4917db6651",
+      "title": "2027年预算编制与绩效目标体系",
+      "description": "市社科联2027年部门预算\"一下二上\"编制情况、一级/二级项目结构与绩效目标指标库（可复用于后续年度编报）",
+      "status": "active",
+      "filename": "project-2027-yusuan-jixiao-0f29ddcb.md",
+      "relativePath": "documents/active/project-2027-yusuan-jixiao-0f29ddcb.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-2027-yusuan-jixiao.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "83e5a044cf73b301efc9657709f2dae6bf5e682ede1e3fdc033491229ff2998f",
+      "sizeBytes": 6369,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4cb9a0ab-7564-502d-94b3-6006d23bed73",
+      "title": "陈白沙诞辰600周年系列活动筹备",
+      "description": "2028年陈白沙（陈献章，1428—1500）诞辰600周年纪念活动的筹备要点、系列活动构想与决策口径（2026年8—9月启动）",
+      "status": "active",
+      "filename": "project-chenbaisha-600-4cb9a0ab.md",
+      "relativePath": "documents/active/project-chenbaisha-600-4cb9a0ab.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-chenbaisha-600.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-12-07T00:24:59.532Z",
+      "revision": 1,
+      "contentHash": "f58c0362c437195159fa8e2d11b471d42002aa794f754775fcc82ff914fe3047",
+      "sizeBytes": 11416,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e66a320f-6b64-5778-bfb3-9b92ce96e7cf",
+      "title": "陈垣研究会筹建",
+      "description": "江门市拟成立陈垣研究会的可行性评估、现实困难与\"分步走\"策略（2026年9月）",
+      "status": "active",
+      "filename": "project-chenyuan-yanjiuhui-e66a320f.md",
+      "relativePath": "documents/active/project-chenyuan-yanjiuhui-e66a320f.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-chenyuan-yanjiuhui.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-30T08:43:01.762Z",
+      "revision": 1,
+      "contentHash": "496f4d3a9f81fcf8ed3b4a45d03c554da99e431ccfbb511c26f24f85a667fdd9",
+      "sizeBytes": 5609,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ef0615e5-3e66-523a-8211-200bfc605c1b",
+      "title": "村民讲村史编撰工程",
+      "description": "江门市《村民讲村史》系列读物编撰工作的部署背景、组织架构、质量要求与进展（2026年启动）",
+      "status": "active",
+      "filename": "project-cunmin-jiang-cunshi-ef0615e5.md",
+      "relativePath": "documents/active/project-cunmin-jiang-cunshi-ef0615e5.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-cunmin-jiang-cunshi.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "673d63dd847664a46a611db0835e15ac5aadb46ebbc58c9ea2a14667728f1b4b",
+      "sizeBytes": 3101,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f5b382f8-d67d-5a83-b92c-2de66f88aa55",
+      "title": "海工装备产业咨政",
+      "description": "第128期《江门智库专报》\"由壳及心\"精准招商建议报告——广东海洋大学课题组供稿，2026年10月21日签发",
+      "status": "active",
+      "filename": "project-haigong-zhuangbei-f5b382f8.md",
+      "relativePath": "documents/active/project-haigong-zhuangbei-f5b382f8.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-haigong-zhuangbei.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-17T23:48:42.868Z",
+      "revision": 1,
+      "contentHash": "c73daede7d3d7744b7011c473baa1f21061a94cbb5c491d928d31bb680a779a5",
+      "sizeBytes": 4946,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a7a6be86-ac3d-5197-867e-b3b2c7b66e21",
+      "title": "金属制品产业强链升级咨政",
+      "description": "江社科联〔2026〕11号《关于优化\"产业版\"营商环境 推动江门金属制品产业强链升级的建议报告》要点与产业链数据（2026年9月29日印发）",
+      "status": "active",
+      "filename": "project-jinshu-zhipin-qianglian-a7a6be86.md",
+      "relativePath": "documents/active/project-jinshu-zhipin-qianglian-a7a6be86.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-jinshu-zhipin-qianglian.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-17T07:05:07.132Z",
+      "revision": 1,
+      "contentHash": "6e9d4b454dab4e156900aa22b61fd459da94116a658acbea180b706f14f427e0",
+      "sizeBytes": 5031,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7b43199a-f908-5138-9a86-86697e960775",
+      "title": "社会团体专项整顿",
+      "description": "江门市各级各类行业协会商会等社会团体存在的问题摸排与专项整顿工作（2026年启动），涵盖四类问题摸排台账、年报问题清单与限期整改通知",
+      "status": "active",
+      "filename": "project-shetuan-zhengdun-7b43199a.md",
+      "relativePath": "documents/active/project-shetuan-zhengdun-7b43199a.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-shetuan-zhengdun.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "9dd099c0fb18d1e7c18018630ef106a0efeb8f352a8828750bde8ad6c668b91e",
+      "sizeBytes": 4123,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "957088b3-9112-5457-b337-0185330fa7bf",
+      "title": "新能源电池全产业链咨政",
+      "description": "杨园华课题组关于强化链主引领、加快构建江门新能源电池全产业链生态的对策建议（2026年）",
+      "status": "active",
+      "filename": "project-xinnengyuan-dianchi-957088b3.md",
+      "relativePath": "documents/active/project-xinnengyuan-dianchi-957088b3.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-xinnengyuan-dianchi.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-17T23:48:42.868Z",
+      "revision": 1,
+      "contentHash": "1de30aa3455340c09c70c54c495ca4d5b99fcc003721dc31be97d5ef882cf49d",
+      "sizeBytes": 2536,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9614132e-56b7-58da-8df3-cf7b18c2421c",
+      "title": "系统运维与经费报销",
+      "description": "市社科联业务综合管理系统运维（2025-2026年）项目的合同履行、经费报销、用款申办与发文办理全流程（2026年9月集中推进）",
+      "status": "active",
+      "filename": "project-xitong-yunwei-jingfei-9614132e.md",
+      "relativePath": "documents/active/project-xitong-yunwei-jingfei-9614132e.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-xitong-yunwei-jingfei.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-19T03:19:59.300Z",
+      "revision": 1,
+      "contentHash": "35b593ac9d75e77165c48c27bc6c34b9e2c2cbbd4f38bb61bb7760b6eeaf6965",
+      "sizeBytes": 6078,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6f5a0fdc-7b50-51ba-abad-8c947223d7e7",
+      "title": "银发资源转化建言",
+      "description": "关于把\"银发资源\"转化为推动发展\"金色动能\"的建议报告——搭建银发智库、银发招商、银发督察三个平台（2026年）",
+      "status": "active",
+      "filename": "project-yinfa-ziyuan-6f5a0fdc.md",
+      "relativePath": "documents/active/project-yinfa-ziyuan-6f5a0fdc.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-yinfa-ziyuan.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "16a8a39c445d19f377788b2709b17b2ba5e73a4b1ff771cec90d3ba168120679",
+      "sizeBytes": 2598,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7322ebca-5135-5594-99da-ea0b9adddb01",
+      "title": "智库专报成果出版",
+      "description": "《江门智库专报咨政成果合订本》《江门市经济社会历史文化研究成果汇编》的排版编校、出版印刷与派发工作（2026年9月推进中）",
+      "status": "active",
+      "filename": "project-zhiku-zhuanbao-chuban-7322ebca.md",
+      "relativePath": "documents/active/project-zhiku-zhuanbao-chuban-7322ebca.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Documents/lingxi-claw/20261112-07-32-55-554/dsh-mnemon-export-20261112/content/wiki/project-zhiku-zhuanbao-chuban.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "1e03d86150680b26ea9257aea28bf22eb464d6bb666d2d2cb5e1afea107213d6",
+      "sizeBytes": 2480,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "43d4166c-6655-508e-9e6d-21a9cffa35fa",
+      "title": "会话纪要｜江门市社科联2026年度社科普及周活动总结报告",
+      "description": "用户要求撰写《江门市社科联关于开展2026年度社科普及周活动的总结报告》：结构对照 `/Users/wangxiao/Mywork/社科普及/` 下 2024、2025 年度两篇总结报告，冒段后分两部分，第一部分含启动日活动、县（市、区）普及活动+社科普及项目、社会组织开展活动三块，第二部分为下一步计划；素材从用户指定的四个目录（2026 社科普及周、2026 年社科普及项目结项材料、社科普及周总结、社科团体总结）中选取提炼，选材向今年省社科联主题“侨批牵四海 科普启新章”倾斜。",
+      "status": "active",
+      "filename": "2026-11-01t00-51-19-mahr-jiangmen-2026-sheke-puj-43d4166c.md",
+      "relativePath": "documents/active/2026-11-01t00-51-19-mahr-jiangmen-2026-sheke-puj-43d4166c.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-01T00-51-19-MAhR-jiangmen_2026_sheke_puji_zhou_summary_report.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-20T03:37:05.873Z",
+      "revision": 1,
+      "contentHash": "b767a4d016cb25e741d50bdf6a99e5fb4b1c3a32b1580fb0e927e19c12157770",
+      "sizeBytes": 3105,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1b7f297f-bc22-5902-bba2-63f8b973ee3d",
+      "title": "会话纪要｜WPS 灵犀智点消耗排查",
+      "description": "用户要查明 10 月 29 日哪些任务的智点消耗超过 300（其中一单 656、一单 1995），以及各自使用的模型。",
+      "status": "active",
+      "filename": "2026-11-01t00-51-29-09wv-wps-lingxi-credit-point-1b7f297f.md",
+      "relativePath": "documents/active/2026-11-01t00-51-29-09wv-wps-lingxi-credit-point-1b7f297f.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-01T00-51-29-09wV-wps_lingxi_credit_points_consumption_analysis.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "3e0d6b789cb34bfb9a99668c9767ad1af40b308c1d55af5e35cab6ae9ddeb02b",
+      "sizeBytes": 2639,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "895c5f8e-8216-58c1-9e52-9ff6e5ea2c02",
+      "title": "会话纪要｜历史学教授名录 Excel 制作与扩充",
+      "description": "用户要求依据 WPS 云盘文件《建国以来中国的教授分级制度经历》并结合互联网资料，在该文件同目录下生成一个历史学教授 Excel；约束：不能删减原文人名，可以补充和去重复。",
+      "status": "active",
+      "filename": "2026-11-01t00-53-39-ytmo-history-professor-roste-895c5f8e.md",
+      "relativePath": "documents/active/2026-11-01t00-53-39-ytmo-history-professor-roste-895c5f8e.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-01T00-53-39-YTMO-history_professor_roster_excel.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "d0df377f8891db9ebd4430022a4402c54cc1a6f55e635c56ca52e30dc9503af0",
+      "sizeBytes": 2638,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7b8f3898-6885-5104-9ae4-d1999a06ab28",
+      "title": "会话纪要｜市社科联项目询价公告与结果公示文件撰写",
+      "description": "用户先后要求在 `/Users/wangxiao/Mywork/综合管理系统/` 下为市社科联两个项目补齐采购文书：运维（2026-2027年）项目在\"议题n…请示\"目录补一份询价公告并缩至1500字以内；开发（2026年）信创化改造项目补监理、咨询两份询价公告，金额与关键信息以用户指定的\"（1.5w加在上线安全检测）附件2…建设方案.wps\"为准，随后删去\"通过中介超市选取\"表述并统一缩至1300字以内；再依次补主办意见、写询价结果公告、按公示改写发文办理笺、统一落款日期并加红头。",
+      "status": "active",
+      "filename": "2026-11-01t00-55-04-e0o8-shishekelian-xunjia-gon-7b8f3898.md",
+      "relativePath": "documents/active/2026-11-01t00-55-04-e0o8-shishekelian-xunjia-gon-7b8f3898.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-01T00-55-04-e0O8-shishekelian_xunjia_gongshi_wenjian.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-30T02:48:12.157Z",
+      "revision": 1,
+      "contentHash": "e54a70a45148d8953c91ee9f051e32b8aee88309b0ac9955d5bf194a16b5327e",
+      "sizeBytes": 4324,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "07d7e318-81be-5c97-a7f9-852908e48add",
+      "title": "会话纪要｜8只蓝筹股对比2024-09-24估值与2026-10-22盘面分析",
+      "description": "用户先后提出：判断2026年10月22日尾盘有无主力救市迹象、3700点下方政策底在3650还是3600、其提供的8只蓝筹股（万华化学、中国移动、中国平安、长江电力、中国海油、招商银行、美的集团、紫金矿业）当日收盘是否低于2024-09-24、以及当前哪些比2024-09-24更低估。",
+      "status": "active",
+      "filename": "2026-11-01t00-58-17-orxg-a-share-bluechip-dcf-vs-07d7e318.md",
+      "relativePath": "documents/active/2026-11-01t00-58-17-orxg-a-share-bluechip-dcf-vs-07d7e318.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-01T00-58-17-oRXG-a_share_bluechip_dcf_vs_20240924.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "1346838d017e25f9a756a95a1f10a3f3a0ed4ad10dbd5ffec6a1a5238f9ffc1b",
+      "sizeBytes": 2602,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "42581798-25d0-5d14-b373-39a4fa080dda",
+      "title": "会话纪要｜在灵犀专业版接入 OpenCode Go 订阅 API（本机中转方案）",
+      "description": "用户目标：把 OpenCode Go 订阅 API 接入灵犀专业版。灵犀「自定义模型」无法发送上游强制要求的 `x-opencode-session` 请求头（直连报 `400 MissingSessionID`），因此采用本机中转方案：本地代理监听 `127.0.0.1:8787`，补齐请求头后转发到 `https://opencode.ai/inference/go/openai/v1`。用户的主要使用场景是公文/文稿改写。",
+      "status": "active",
+      "filename": "2026-11-03t00-15-26-cf5t-lingxi-opencode-go-prox-42581798.md",
+      "relativePath": "documents/active/2026-11-03t00-15-26-cf5t-lingxi-opencode-go-prox-42581798.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-03T00-15-26-cF5T-lingxi_opencode_go_proxy_integration.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-12-01T23:55:06.256Z",
+      "revision": 1,
+      "contentHash": "b7b0407f62c89eb75b13630be0322bd19ec616bd3ce5cbb64a78201e49fce0e9",
+      "sizeBytes": 4384,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "44c27318-64c3-5968-b014-030477d9b7b6",
+      "title": "会话纪要｜五邑大学调研材料准备：立项结项文档拆分与科研数据分析",
+      "description": "总体状态：用户围绕\"1103 五邑大学调研\"（目录 `/Users/wangxiao/Mywork/社科普及/调研地图、调研计划/1103五邑大学调研/`）完成 1 项文档拆分和 4 项数据分析。除拆分稿外，其余分析均以对话文本交付，未见用户对各项分析结果明确验收或否定。",
+      "status": "active",
+      "filename": "2026-11-04t03-26-18-gsnc-wuyi-university-survey--44c27318.md",
+      "relativePath": "documents/active/2026-11-04t03-26-18-gsnc-wuyi-university-survey--44c27318.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-04T03-26-18-GSNc-wuyi_university_survey_materials_analysis.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "5bd7b1c8af106ca520459959422e9b169380c03fd83518bb2c5617cd55292972",
+      "sizeBytes": 4820,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "75f1d72f-ec33-5b1a-aa7a-e6d277579c52",
+      "title": "会话纪要｜江门市五中全会精神专家座谈会讲话稿与主持词撰写",
+      "description": "用户基于 `/Users/wangxiao/Mywork/2026.11/1102五中全会座谈会` 文件夹内资料及网络信息，先后提出两项 docx 撰写任务：①撰写“在江门市社科理论界学习宣传贯彻党的二十届五中全会精神专家座谈会上的讲话”，1500–1800 字，格式仿照该文件夹“往期宣传部领导讲话”目录下的讲话稿；②在指出官方部领导讲话已存在于 `/Users/wangxiao/Mywork/2026.11/1102五中全会座谈会/3.部领导讲话/20261105在江门市社科理论界学习宣传贯彻党的二十届五中全会精神专家座谈会上的讲话.docx` 后，要求撰写“江门市社科理论界学习宣传贯彻党的二十届五中全会精神专家座谈会主持词”，900–1500 字，参考“4.主持词/往期座谈会主持词”的格式。",
+      "status": "active",
+      "filename": "2026-11-06t00-46-03-tkyn-jiangmen-wuzhongquanhui-75f1d72f.md",
+      "relativePath": "documents/active/2026-11-06t00-46-03-tkyn-jiangmen-wuzhongquanhui-75f1d72f.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-06T00-46-03-tKYn-jiangmen_wuzhongquanhui_zuotanhui_jianggao_zhuchici.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "c06c848641ab9519db229f3087aa70a271a3c77ced9e1f3594770ea0c4664e5c",
+      "sizeBytes": 3355,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "026927a6-05a3-5920-8ccc-0c32001b6dcf",
+      "title": "会话纪要｜灵犀记忆与技能迁移到 DeepSeek Harness",
+      "description": "用户同时使用 WPS 灵犀与 DeepSeek Harness，要求把灵犀的记忆/知识库复制给 DeepSeek 的 dsh-mnemon 插件，之后又要求把灵犀安装的 skills 装进 DeepSeek Harness；首次安装时用户授权助手代为执行（需先退出 DSH）。",
+      "status": "active",
+      "filename": "2026-11-08t01-32-24-ddhb-lingxi-to-dsh-memory-sk-026927a6.md",
+      "relativePath": "documents/active/2026-11-08t01-32-24-ddhb-lingxi-to-dsh-memory-sk-026927a6.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-08T01-32-24-DDHB-lingxi_to_dsh_memory_skill_migration.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-24T08:17:53.297Z",
+      "revision": 1,
+      "contentHash": "48ba17de53e87c072f67ed125599e76984bd18361b82dd32bfb954364404851b",
+      "sizeBytes": 3044,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e8e02ff3-a3ca-5d9f-b41a-be01063a34d9",
+      "title": "会话纪要｜day1025 论文讨论合订本合并及论文十五相关史实问答",
+      "description": "用户要求把 `/Users/wangxiao/Mywork/Study/暨大研修班/陈广恩 史学理论与方法/day1025论文讨论` 目录下“1-15、16-21 的简明版与评价合订本”两个 docx 合并。",
+      "status": "active",
+      "filename": "2026-11-09t00-42-21-gsqf-day1025-e8e02ff3.md",
+      "relativePath": "documents/active/2026-11-09t00-42-21-gsqf-day1025-e8e02ff3.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-09T00-42-21-GsQF-day1025.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "0c1fad62b23f32a074f944fda89c606a77be8fdfad4b99639f3cdd5e129bb814",
+      "sizeBytes": 2548,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "669992e0-e8da-593a-a1bc-3c718daefa53",
+      "title": "会话纪要｜2026年度江门分院课题成果评分汇总表制作",
+      "description": "用户要求根据\"/Users/wangxiao/Mywork/省社科院江门分院/8.结题评审/2026年分院课题结题专家评分表\"目录下全部专家评分文件，仿照同路径下 2025 年度汇总表（.et）的格式，生成\"2026年度广东省社会科学院江门分院课题成果评分汇总表.xlsx\"。",
+      "status": "active",
+      "filename": "2026-11-09t13-47-51-6clx-2026-jiangmen-academy-s-669992e0.md",
+      "relativePath": "documents/active/2026-11-09t13-47-51-6clx-2026-jiangmen-academy-s-669992e0.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-09T13-47-51-6Clx-2026_jiangmen_academy_scoring_summary_table.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "b3bd1d4f16617486da7081744591e6452410f4aae16f2af189abfd7c388d846d",
+      "sizeBytes": 2415,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b17600a5-c09a-5183-84fb-de64671eef2f",
+      "title": "会话纪要｜市社科联业务综合管理系统开发（2026年）信创化改造——自行采购公告与评审文件",
+      "description": "用户目标：为该项目（立项批复江政数函〔2026〕42号，助手报告核定总额54.94万）确定开发建设单位，采用单位网站发公告、自行组织比选、不委托代理机构的方式；项目目录 `/Users/wangxiao/Mywork/综合管理系统/市社科联业务综合管理系统开发（2026年）信创化改造`。",
+      "status": "active",
+      "filename": "2026-11-09t13-49-09-t0ne-b17600a5.md",
+      "relativePath": "documents/active/2026-11-09t13-49-09-t0ne-b17600a5.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-09T13-49-09-t0Ne.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-19T08:20:37.093Z",
+      "revision": 1,
+      "contentHash": "3ae0b8f2667721a27966efc16e2ce78286fc97a62404b683c0ee42e9c699c820",
+      "sizeBytes": 5245,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7440ed71-356f-5419-8946-a1f60678c152",
+      "title": "会话纪要｜江门市社科理论界学习贯彻党的二十届五中全会精神座谈会材料撰写",
+      "description": "用户要求依据 `/Users/wangxiao/Mywork/2026.11/1102五中全会座谈会` 文件夹内容并结合网络信息，为该专家座谈会撰写系列材料，均以 docx 交付。",
+      "status": "active",
+      "filename": "2026-11-11t23-33-36-eesa-7440ed71.md",
+      "relativePath": "documents/active/2026-11-11t23-33-36-eesa-7440ed71.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-11T23-33-36-Eesa.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "4407a3e039551f30e713b812b2102b4ec3913c72e0badeaf98179c9258820dc6",
+      "sizeBytes": 2611,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e584b37b-8226-50b2-8cef-9a883ed8b178",
+      "title": "会话纪要｜江门市社科理论界五中全会精神专家座谈会系列文稿（讲话稿/主持词/信息稿）",
+      "description": "用户围绕 2026-11-12 江门市社科理论界学习宣传贯彻党的二十届五中全会精神专家座谈会，先后要求撰写三份 docx 文稿，素材目录为 `/Users/wangxiao/Mywork/2026.11/1102五中全会座谈会`，格式均须仿照目录内往期稿件。",
+      "status": "active",
+      "filename": "2026-11-11t23-34-21-vnef-jiangmen-wuzhongquanhui-e584b37b.md",
+      "relativePath": "documents/active/2026-11-11t23-34-21-vnef-jiangmen-wuzhongquanhui-e584b37b.md",
+      "sourcePaths": [
+        "/Users/wangxiao/Library/Application Support/WPS 灵犀/app-server-data/accounts/1434329754/memories/rollout_summaries/2026-11-11T23-34-21-vneF-jiangmen_wuzhongquanhui_zuotanhui_wengao_sanjian.md"
+      ],
+      "sessionIds": [],
+      "createdAt": "2026-11-11T23:47:04.000Z",
+      "updatedAt": "2026-11-11T23:47:04.000Z",
+      "lastAccessedAt": "2026-11-11T23:47:04.000Z",
+      "revision": 1,
+      "contentHash": "ef19bec14ae9dc6ee378d3949953d05fe3d7e249b343570fd3cc090ee3854967",
+      "sizeBytes": 3485,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c7645e9e-a08b-4c5d-93dc-a5e60499b9c9",
+      "title": "DSH「深度求索中，用时」实时计时器原理与不准原因",
+      "description": "DSH Web 界面 live run clock（deepDivingFor 计时）的实现机制、时间戳来源与显示偏差的五个根因，附源码位置",
+      "status": "active",
+      "filename": "dsh-c7645e9e.md",
+      "relativePath": "documents/active/dsh-c7645e9e.md",
+      "sourcePaths": [
+        "lib/client.js"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-122d6d43-e43d-467a-b541-2895b16c273b"
+      ],
+      "createdAt": "2026-11-12T01:08:04.381Z",
+      "updatedAt": "2026-11-12T01:08:04.381Z",
+      "lastAccessedAt": "2026-11-24T08:17:53.297Z",
+      "revision": 1,
+      "contentHash": "19c704bb25ee4067aeb93cdfcfcf09ed2a6138062331fa10ac8a64b8b841b33e",
+      "sizeBytes": 3115,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "69adc1e7-785d-4096-acf4-4a715653c5aa",
+      "title": "蔡科（蔡俊彬）文稿风格档案",
+      "description": "从 2021—2025 年 54 份讲话稿/主持词/简讯/总结语料提炼的签名手法、五体骨架、零件库、仿写 SOP 与易错边界",
+      "status": "active",
+      "filename": "document-69adc1e7.md",
+      "relativePath": "documents/active/document-69adc1e7.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "session-b3736ab9-65e9-4113-9987-f59ada2507a8"
+      ],
+      "createdAt": "2026-11-12T02:30:30.151Z",
+      "updatedAt": "2026-11-12T02:30:30.151Z",
+      "lastAccessedAt": "2026-12-01T08:50:01.567Z",
+      "revision": 1,
+      "contentHash": "55dcb700c6937df321817174278a03f1cd2fd712840dfd80bf51422f4fca2724",
+      "sizeBytes": 18031,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "41d7a6c5-c7d6-4dfb-a132-d31f171b3aa1",
+      "title": "宣读型工作报告范式（社科联全委会/常委会）",
+      "description": "从《社科联系统公文汇编》第二部分（6篇会议讲话，实为4篇工作报告+1讲话+1综述）提炼的报告骨架、小标题句法、数据写法与零件库；含\"特此报告\"适用边界",
+      "status": "active",
+      "filename": "document-41d7a6c5.md",
+      "relativePath": "documents/active/document-41d7a6c5.md",
+      "sourcePaths": [
+        "gongwen/报告类范式.md",
+        "gongwen/汇编.txt"
+      ],
+      "sessionIds": [
+        "session-b3736ab9-65e9-4113-9987-f59ada2507a8"
+      ],
+      "createdAt": "2026-11-12T06:25:52.562Z",
+      "updatedAt": "2026-11-12T06:25:52.562Z",
+      "lastAccessedAt": "2026-11-24T01:11:53.549Z",
+      "revision": 1,
+      "contentHash": "f6a593e9f6122bde17ad37f16389944420d06543155a075d58c53d4a30a8ba9b",
+      "sizeBytes": 8737,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2907cf88-d46b-4fb5-aaa1-b90608be1d5b",
+      "title": "2026年全委会报告多模型并行出稿对比（11路由，截至18:58）",
+      "description": "市社科联九届二次全委会报告及4份配套材料的11路由并行出稿记录：可用路由、字数合规、结构差异与质检修正（阶段性）",
+      "status": "active",
+      "filename": "2026-11-18-58-2907cf88.md",
+      "relativePath": "documents/active/2026-11-18-58-2907cf88.md",
+      "sourcePaths": [
+        "交付"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-f15cc3ed-ab47-4016-bb27-b5e2e757470d"
+      ],
+      "createdAt": "2026-11-12T10:59:09.999Z",
+      "updatedAt": "2026-11-12T10:59:09.999Z",
+      "lastAccessedAt": "2026-11-24T03:45:10.714Z",
+      "revision": 1,
+      "contentHash": "16932e784349a72b3aeabfd7a123e409e6994bb47b464391affc6b25d700fb92",
+      "sizeBytes": 4073,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c2e7bd2b-8548-4b65-a681-13893830d80d",
+      "title": "2026年全委会报告多模型出稿：定稿交付与融合建议（7家完成）",
+      "description": "七家模型五份材料定稿交付状态、字数终检、横向对比新增结论与融合取舍建议（接续 2907cf88 阶段记录）",
+      "status": "active",
+      "filename": "2026-7-c2e7bd2b.md",
+      "relativePath": "documents/active/2026-7-c2e7bd2b.md",
+      "sourcePaths": [
+        "qwh2026/对比表.md",
+        "qwh2026/tools/md2docx.py",
+        "qwh2026/交付"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-494501cd-47b7-490a-8787-d47ef2d4784d"
+      ],
+      "createdAt": "2026-11-12T11:08:41.161Z",
+      "updatedAt": "2026-11-12T11:08:41.161Z",
+      "lastAccessedAt": "2026-11-24T03:45:10.714Z",
+      "revision": 1,
+      "contentHash": "bab8681977624b90b862ab5da1737f58aea2852cb7dda787208f27fbd220fd64",
+      "sizeBytes": 3884,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "677c5f47-91fd-4297-a09e-8d7e993e44d4",
+      "title": "多模型出稿的定稿缺陷修复与打包命名规范（qwh2026 收尾）",
+      "description": "多模型并行出稿交付前的六类缺陷及修法、第五部分体例统一规则、包内文件名加模型名前缀的命名约定与核验方法；接续 2907cf88、c2e7bd2b 两份阶段记录",
+      "status": "active",
+      "filename": "qwh2026-677c5f47.md",
+      "relativePath": "documents/active/qwh2026-677c5f47.md",
+      "sourcePaths": [
+        "qwh2026/对比表.md",
+        "qwh2026/交付"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-cfa75796-3554-44e7-96b8-c6e64ed18d49"
+      ],
+      "createdAt": "2026-11-12T11:55:31.642Z",
+      "updatedAt": "2026-11-12T11:55:31.642Z",
+      "lastAccessedAt": "2026-11-13T01:50:55.806Z",
+      "revision": 1,
+      "contentHash": "3d3b036452899372ffd649c80d5dbc22199f0c1694087ca2ff902b59592ad274",
+      "sizeBytes": 4738,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7b1b0728-f219-4bbf-b189-1c357333bcd4",
+      "title": "2026年全委会报告《起草说明》对齐核查与重写记录（wps_work）",
+      "description": "按《江门市社科联九届二次全委会报告》原文重写配套起草说明的核查结论：报告真实结构、原稿臆造内容清单、数据口径、字数与公文版式参数、可复用检查清单",
+      "status": "active",
+      "filename": "2026-wps-work-7b1b0728.md",
+      "relativePath": "documents/active/2026-wps-work-7b1b0728.md",
+      "sourcePaths": [
+        "wps_work"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-f2f3573d-892f-4863-a2bf-2d60a8d7bccd"
+      ],
+      "createdAt": "2026-11-13T01:35:05.668Z",
+      "updatedAt": "2026-11-13T01:35:05.668Z",
+      "lastAccessedAt": "2026-11-24T02:58:37.982Z",
+      "revision": 1,
+      "contentHash": "af38bfbdee8c493b3b9c3955479ec3432ef099169f38bb2414eb79f6144c9544",
+      "sizeBytes": 5472,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ad940525-eaaf-4116-b606-1f173c1209a8",
+      "title": "DSH 本机技能适配与验证记录（8 个技能装入 ~/.dsh/skills，Linux / Python 3.7）",
+      "description": "把 8 个中文技能改造为 DSH 可用形态的适配规则、环境依赖修法、实测结果与已知限制（含公文版式差异、PDF 导出缺口）",
+      "status": "active",
+      "filename": "dsh-8-dsh-skills-linux-python-3-7-ad940525.md",
+      "relativePath": "documents/active/dsh-8-dsh-skills-linux-python-3-7-ad940525.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-ed0fac88-d764-44e7-b2e7-1c3b5837d05b"
+      ],
+      "createdAt": "2026-11-13T02:05:14.112Z",
+      "updatedAt": "2026-11-13T02:05:14.112Z",
+      "lastAccessedAt": "2026-11-13T02:05:14.112Z",
+      "revision": 1,
+      "contentHash": "398cebc8de5134a6a78e1a3d51c4dca871ac7fa312ac149096b9f081d47280c0",
+      "sizeBytes": 4771,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "329b6cf8-4877-4513-81bd-61ca7963d42a",
+      "title": "2026年全委会五份材料交叉审稿意见（数据口径/重复表述/版式缺陷）",
+      "description": "对2026年市社科联九届二次全委会5份上会材料（报告、智库/规划/普及总结、起草说明）的逐份审稿结论：6处必改数据、报告与总结重复句、体例不一致、OOXML版式缺陷与字数实测",
+      "status": "active",
+      "filename": "2026-329b6cf8.md",
+      "relativePath": "documents/active/2026-329b6cf8.md",
+      "sourcePaths": [
+        "mat/1113市社科联第九届委员会第二次全体（扩大）会议暨第四届侨都江门新型智库建设经验交流会/素材/今年写过的总结/工作记录.docx",
+        "txt/1113市社科联第九届委员会第二次全体（扩大）会议暨第四届侨都江门新型智库建设经验交流会/素材/今年写过的总结/工作记录.txt"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-5735fb68-667c-44b8-a77d-b310c4086c5e"
+      ],
+      "createdAt": "2026-11-13T07:02:30.350Z",
+      "updatedAt": "2026-11-13T07:02:30.350Z",
+      "lastAccessedAt": "2026-11-16T02:14:00.968Z",
+      "revision": 1,
+      "contentHash": "4c265414e9c3cd0d78c2105b1f7a5d91dba39c38717a2968b06d718cc7c85cc8",
+      "sizeBytes": 6306,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "67f97f77-5ce1-40e2-8267-e77b9a80d23a",
+      "title": "专项经费划拨汇报（模板3版式）制作要点：以梁启超研究会经费汇报为例",
+      "description": "qwb2026 工作区按“文件3”模板生成一页式专项经费划拨汇报的实测版式参数、三段式正文写法、附件/落款缩进数值、一页校验算法与取数口径，含 python-docx 实现要点",
+      "status": "active",
+      "filename": "3-67f97f77.md",
+      "relativePath": "documents/active/3-67f97f77.md",
+      "sourcePaths": [
+        "qwb2026/build.py",
+        "qwb2026/关于研究划拨江门市梁启超研究会专项经费的汇报.docx"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-8a9fc22b-4d1f-4cdb-8927-6204b1628417"
+      ],
+      "createdAt": "2026-11-13T09:08:27.963Z",
+      "updatedAt": "2026-11-13T09:08:27.963Z",
+      "lastAccessedAt": "2026-12-02T08:54:36.755Z",
+      "revision": 1,
+      "contentHash": "6023b603922b51111a5346fc996e7fc3a15ac8981def96347cfbafaad943fd8c",
+      "sizeBytes": 5415,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "af9a6b7b-1588-495a-8d36-713feb5b7eb4",
+      "title": "2026年人才工作总结与2027年计划：多模型整合交付与人才线数据口径裁定",
+      "description": "市社科联2026年度人才工作总结代拟任务的四稿整合结论、人才线数据口径裁定与报送前核实事项",
+      "status": "active",
+      "filename": "2026-2027-af9a6b7b.md",
+      "relativePath": "documents/active/2026-2027-af9a6b7b.md",
+      "sourcePaths": [
+        "rencai/brief/人才任务书.md",
+        "rencai/out/最终版/比稿说明.md",
+        "rencai/out/最终版/人才工作总结.md"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a49389f6-3635-45d0-9812-f0d341824caf"
+      ],
+      "createdAt": "2026-11-16T02:14:36.396Z",
+      "updatedAt": "2026-11-16T02:14:36.396Z",
+      "lastAccessedAt": "2026-11-20T08:33:18.660Z",
+      "revision": 1,
+      "contentHash": "4f8d07fe238a90baf463ff2099facca32ce8aa83a2c437ddc7637d1584b95bf2",
+      "sizeBytes": 4440,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1cac4b9f-0c22-492c-b311-1a62573a1352",
+      "title": "2026年人才工作总结定稿：母本三三制改稿与两稿整合结论",
+      "description": "市社科联2026年人才工作总结按用户四条指令整合定稿（1831字）：三块成效/三条问题/三条计划、六字对六字小标题、删专家库人数与具体日期，含取稿取舍与待核口径",
+      "status": "active",
+      "filename": "2026-1cac4b9f.md",
+      "relativePath": "documents/active/2026-1cac4b9f.md",
+      "sourcePaths": [
+        "rencai/out/整合版/市社科联2026年人才工作总结和2027年人才工作计划.docx",
+        "rencai/out/整合版/人才工作总结.md",
+        "rencai/tools/md2docx_ht.py",
+        "rencai/tools/redline_shape.xml"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-7ddc8893-3436-45a8-ade0-1b39d3eeb648"
+      ],
+      "createdAt": "2026-11-16T07:30:17.308Z",
+      "updatedAt": "2026-11-16T07:30:17.308Z",
+      "lastAccessedAt": "2026-11-24T02:58:37.982Z",
+      "revision": 1,
+      "contentHash": "c56452af8cf60e3317fa1ce0aa1861073a9702a63bcf62da4af9be9b0e907405",
+      "sizeBytes": 4849,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d89d767e-49c0-4d62-a49d-9a513345b5ed",
+      "title": "2026年人才工作总结二轮定稿：小标题补写、问题换角度与计划降调",
+      "description": "市社科联2026年人才总结第二轮定稿（1787字）：成效三块加六字对句小标题、存在问题换成抓手/黏性/评价导向三个新角度、下一步计划照2025年表述降调去指标，含生成校验与待核口径",
+      "status": "active",
+      "filename": "2026-d89d767e.md",
+      "relativePath": "documents/active/2026-d89d767e.md",
+      "sourcePaths": [
+        "rencai/out/整合版2/市社科联2026年人才工作总结和2027年人才工作计划.docx",
+        "rencai/out/整合版2/人才工作总结.md",
+        "rencai/tools/md2docx_ht.py"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a3b1b518-b6d5-41aa-b4fd-7b580ca7b231"
+      ],
+      "createdAt": "2026-11-17T01:54:43.505Z",
+      "updatedAt": "2026-11-17T01:54:43.505Z",
+      "lastAccessedAt": "2026-11-17T02:21:34.280Z",
+      "revision": 1,
+      "contentHash": "397f370b74dc18b808885eb53601bb1b526db0a62ca3b81c5163cb43b931180a",
+      "sizeBytes": 4579,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "228aa309-ea1e-44bc-b859-e86937d4ca2a",
+      "title": "kdocs-cli（金山文档 Skill）替代 dsh-wps 插件实测结论",
+      "description": "2026-11-17 实测：金山文档官方 Skill（kdocs-cli）可完全替代 dsh-wps 插件，砍掉每轮约 10 万 token 的工具定义常驻开销；含安装、认证、测试矩阵与待决事项",
+      "status": "active",
+      "filename": "kdocs-cli-skill-dsh-wps-228aa309.md",
+      "relativePath": "documents/active/kdocs-cli-skill-dsh-wps-228aa309.md",
+      "sourcePaths": [
+        "kdocs-skill/SKILL.md",
+        "kdocs-skill/scripts/setup.sh"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a511395e-f793-4512-8799-07215e891da3"
+      ],
+      "createdAt": "2026-11-17T02:59:08.225Z",
+      "updatedAt": "2026-11-17T02:59:08.225Z",
+      "lastAccessedAt": "2026-12-03T08:38:11.271Z",
+      "revision": 1,
+      "contentHash": "82cf8f6a538dc0dd29d2fe130fc0b5073bb68be6e40e68c35e4a8b8fa482f7da",
+      "sizeBytes": 4387,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "23a9408e-5e61-4370-bdde-bb2147dbb2f3",
+      "title": "江门公共建筑处置调研：档案中心挂牌转让与演艺中心司法拍卖（2025—2026）",
+      "description": "两处公共建筑处置的性质区分、关键数据、化债盘活\"三资\"政策背景与成文引用提醒，供咨政选题参考",
+      "status": "active",
+      "filename": "2025-2026-23a9408e.md",
+      "relativePath": "documents/active/2025-2026-23a9408e.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-b394f7af-ef43-465e-817e-b3ef9792edaf"
+      ],
+      "createdAt": "2026-11-17T23:49:27.120Z",
+      "updatedAt": "2026-11-17T23:49:27.120Z",
+      "lastAccessedAt": "2026-11-30T08:43:01.762Z",
+      "revision": 1,
+      "contentHash": "8c2430415128d9a926b01231e8073064fa33be95db7dfeaf2a6cb496542603b7",
+      "sizeBytes": 5266,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5526d2ac-9113-4dc8-93f7-5ac10496a8de",
+      "title": "业务综合管理系统后台勘察：三痛点实测证据与安全发现",
+      "description": "admin后台只读勘察结论：批量/备份/审批重载三痛点证据、端点清单与安全发现，供改造需求清单引用",
+      "status": "active",
+      "filename": "document-5526d2ac.md",
+      "relativePath": "documents/active/document-5526d2ac.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-19d7653a-98d2-49d2-b4b0-03aa94d80682"
+      ],
+      "createdAt": "2026-11-19T06:13:23.597Z",
+      "updatedAt": "2026-11-19T06:13:23.597Z",
+      "lastAccessedAt": "2026-11-19T08:20:37.093Z",
+      "revision": 1,
+      "contentHash": "c82875e925c76fc8f4310c6a0c73416f0ed16650aa0526eb548fe27fb57e0162",
+      "sizeBytes": 4273,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b3c8bc53-ffe7-4aa7-b206-5698c3dfd0c4",
+      "title": "改造需求清单交付纪要：终稿62条与简明版19项（信创化改造）",
+      "description": "市社科联信创化改造需求清单两版交付件的结构、32条附件融合决策、现状口径与docx排版自检记录；关联采购纪要与docx格式教训",
+      "status": "active",
+      "filename": "62-19-b3c8bc53.md",
+      "relativePath": "documents/active/62-19-b3c8bc53.md",
+      "sourcePaths": [
+        "改造需求清单_终稿.md",
+        "改造需求清单_简明版.md"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-27366281-d816-49a7-90df-c97e6b00c082"
+      ],
+      "createdAt": "2026-11-19T07:14:52.113Z",
+      "updatedAt": "2026-11-19T07:14:52.113Z",
+      "lastAccessedAt": "2026-11-19T08:20:37.093Z",
+      "revision": 1,
+      "contentHash": "9d07b10e8fb60b90cac8c351a474a44f883c8b70385050b105aa3477dc63e582",
+      "sizeBytes": 5029,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b59331ef-13bc-464a-8ecf-a5274615bfa6",
+      "title": "会话纪要｜《七条硬措施报告》审核校对（第一轮，2026-11-19）",
+      "description": "江社科联〔2026〕13号报告第一轮校对结论与事实核实记录，供第二轮送校时对照落实情况",
+      "status": "active",
+      "filename": "2026-11-19-b59331ef.md",
+      "relativePath": "documents/active/2026-11-19-b59331ef.md",
+      "sourcePaths": [
+        "jd13/原稿.txt",
+        "jd13/关于《七条硬措施报告》的审核校对意见.md",
+        "jd13/关于《七条硬措施报告》的审核校对意见.docx"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-93a5f879-0453-4ad2-93e3-25725616cc93"
+      ],
+      "createdAt": "2026-11-19T07:56:34.759Z",
+      "updatedAt": "2026-11-19T07:56:34.759Z",
+      "lastAccessedAt": "2026-12-07T00:24:59.532Z",
+      "revision": 1,
+      "contentHash": "999e793625a2ebe71b3fae3e059d1a7356d0b636577c31a018eeec8b8ed28279",
+      "sizeBytes": 3466,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fb9a4d5e-72e4-4c46-a778-0df88654cfdf",
+      "title": "2026年社科联全委会致辞稿：五稿整合定稿、历年去重约束与路由变动",
+      "description": "分管市领导致辞稿（1113会议）五路出稿整合交付记录：取稿取舍、2023—2025历年致辞去重约束、glm/sensenova路由变动与待核事项",
+      "status": "active",
+      "filename": "2026-fb9a4d5e.md",
+      "relativePath": "documents/active/2026-fb9a4d5e.md",
+      "sourcePaths": [
+        "cz/out/最终版/致辞稿.md",
+        "cz/out/最终版/比稿说明.md",
+        "cz/out/最终版/致辞稿（整合版）.docx",
+        "cz/交付/致辞稿_五稿与最终版.zip"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-ddcec516-aae1-40be-bd28-bb1b8516533f"
+      ],
+      "createdAt": "2026-11-20T03:51:07.732Z",
+      "updatedAt": "2026-11-20T03:51:07.732Z",
+      "lastAccessedAt": "2026-11-20T08:33:18.660Z",
+      "revision": 1,
+      "contentHash": "e937640663033d2266085bd81253c79584eb1cff40caa8ee51478cea2e11634b",
+      "sizeBytes": 5341,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c5fb1e09-5cc0-4d2e-87f6-22dcc121055a",
+      "title": "2026年社科联全委会致辞稿v2：宏观化重构、2025式避让与五模型再比稿",
+      "description": "在五稿整合版（fb9a4d5e）交付后，按用户“提高站位、不复述量化工作、少参照2025年致辞”要求重立的终版（2453字）记录：结构、模型取舍、历年去重与待核事项",
+      "status": "active",
+      "filename": "2026-v2-2025-c5fb1e09.md",
+      "relativePath": "documents/active/2026-v2-2025-c5fb1e09.md",
+      "sourcePaths": [
+        "cz/out/最终版2/致辞稿.md",
+        "cz/out/最终版2/致辞稿（终版）.docx",
+        "cz/out/最终版2/比稿说明.md",
+        "cz/交付/致辞稿_终版v2（五模型比稿整合）.zip"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-717ba240-dace-4eb3-8c2e-a2a75060cbe0"
+      ],
+      "createdAt": "2026-11-20T04:01:17.124Z",
+      "updatedAt": "2026-11-20T04:01:17.124Z",
+      "lastAccessedAt": "2026-11-20T08:33:18.660Z",
+      "revision": 1,
+      "contentHash": "c268ac4b9258f5909b6cac847ed34cac5019a1d289b0cb6461a59406e829629e",
+      "sizeBytes": 5249,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e4c4ce79-3d08-4c09-81b9-5860d299f5b1",
+      "title": "2026年社科联全委会致辞定稿（1120）：宣传部口径改写、党代会句插入与 docx 原位改字法",
+      "description": "v2（2453字）之后的定稿（致辞1120.docx，2627字）：讲话人改为宣传部口径、四点要求与\"六比\"变化、市第十五次党代会句的插入位置与备选，以及保留红头/嵌入字体的 docx 原位插入 run 做法与校验项",
+      "status": "active",
+      "filename": "2026-1120-docx-e4c4ce79.md",
+      "relativePath": "documents/active/2026-1120-docx-e4c4ce79.md",
+      "sourcePaths": [
+        "cz/定稿/致辞1120.docx",
+        "cz/定稿/致辞1120.txt",
+        "cz/定稿/20261120 在市社科联第九届二次全委会暨第四届侨都江门新型智库建设经验交流会上的致辞(2)-加党代会句.docx"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-70836dfd-45bd-4af3-bc3c-afda07d1c100"
+      ],
+      "createdAt": "2026-11-20T08:34:12.413Z",
+      "updatedAt": "2026-11-20T08:34:12.413Z",
+      "lastAccessedAt": "2026-11-24T01:36:30.722Z",
+      "revision": 1,
+      "contentHash": "eceb0567a16ee33b1eb3e1bbb28467e1850c7366b405f6bb4963c404d653893f",
+      "sizeBytes": 5220,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2836b81b-905f-4663-95a9-dd4e50acfa4d",
+      "title": "PDF 475109835 损坏取证与抢救记录：三层损坏判定、探针脚本与重建版交付",
+      "description": "损坏扫描版 PDF（O'Reilly 书，685页）的逐层取证结论：三层损坏（魔数小写/xref 坏死/载荷系统性破坏）、探针与重建脚本要点、不可恢复判定与来源重取建议",
+      "status": "active",
+      "filename": "pdf-475109835-2836b81b.md",
+      "relativePath": "documents/active/pdf-475109835-2836b81b.md",
+      "sourcePaths": [
+        "probe4.py",
+        "probe5.py",
+        "probe7.py",
+        "recover.py",
+        "scan_stats.py",
+        "test_img16.jpg"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-34fb3aa9-39d2-4fde-86c3-5aeedcd8749d"
+      ],
+      "createdAt": "2026-11-23T05:49:51.606Z",
+      "updatedAt": "2026-11-23T05:49:51.606Z",
+      "lastAccessedAt": "2026-11-23T05:49:51.606Z",
+      "revision": 1,
+      "contentHash": "cb41c0509d683325d6c81b011b0dff692a94869986490ed5627b22490e7c0f06",
+      "sizeBytes": 5010,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cc18ac75-b47b-4ae0-ab7e-930554b2bc0c",
+      "title": "欢欢吹牛小屋（UID 13920437）城投债内容调研：10 条视频盘点、观点三段线与引用口径",
+      "description": "B站UP主城投债内容调研交付记录：视频清单、核心观点、演变分期、引用风险提示与交付文件路径",
+      "status": "active",
+      "filename": "uid-13920437-10-cc18ac75.md",
+      "relativePath": "documents/active/uid-13920437-10-cc18ac75.md",
+      "sourcePaths": [
+        "outputs/B站UP主题总结-欢欢吹牛小屋-城投债.md",
+        "outputs/B站UP主题总结-欢欢吹牛小屋-城投债.html"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-bf3ec76c-c7ff-4d39-96dc-93815c0e63ae"
+      ],
+      "createdAt": "2026-11-23T09:14:11.153Z",
+      "updatedAt": "2026-11-23T09:14:11.153Z",
+      "lastAccessedAt": "2026-11-24T02:13:34.328Z",
+      "revision": 1,
+      "contentHash": "920e694a7306f1607caac97603ee6e7c5d1a6c1b86960e993f50c7b1a858fc12",
+      "sizeBytes": 4225,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "185bf2ee-cc85-4a75-9265-d6a7d0d43ef5",
+      "title": "红头报送件 md→docx 转换要点：母本版式参数、红线 shape 修复与报送质检清单",
+      "description": "md2docx_ht.py 红头报送件转换的母本实测段落参数、红线 shape（mc:AlternateContent）修复与报送前质检清单，含 2026 乡村振兴总结交付实例",
+      "status": "active",
+      "filename": "md-docx-shape-185bf2ee.md",
+      "relativePath": "documents/active/md-docx-shape-185bf2ee.md",
+      "sourcePaths": [
+        "xc/out/最终版/乡村振兴工作总结.md",
+        "xc/out/最终版/比稿说明.md",
+        "xc/out/最终版/2026年乡村振兴工作总结的报告（市社科联报送稿）.docx",
+        "xc/交付/乡村振兴总结_四稿与最终版.zip"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-eeffb6b7-4052-4239-b373-614d19ce456d"
+      ],
+      "createdAt": "2026-11-24T01:38:08.969Z",
+      "updatedAt": "2026-11-24T01:38:08.969Z",
+      "lastAccessedAt": "2026-12-02T08:54:36.755Z",
+      "revision": 1,
+      "contentHash": "d13b247b753ffd391af38fb40dbc9d497e25ff82708a94ee4df814ee1461e4ab",
+      "sizeBytes": 7036,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "13d44abd-6d3f-49bb-8e0b-9af7444a8dc0",
+      "title": "OpenCode Go 套餐模型额度与定价实测快照（2026-11-24 registry）",
+      "description": "2026-11-24 实测 opencode Go 各模型月额度/单价/隐私标志全表、GLM-5.3 促销到期口径、限速结构与前五选型建议",
+      "status": "active",
+      "filename": "opencode-go-2026-11-24-registry-13d44abd.md",
+      "relativePath": "documents/active/opencode-go-2026-11-24-registry-13d44abd.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-d2f406d8-e4fb-4794-9065-6453ad209306"
+      ],
+      "createdAt": "2026-11-24T03:45:47.937Z",
+      "updatedAt": "2026-11-24T03:45:47.937Z",
+      "lastAccessedAt": "2026-12-01T23:55:06.256Z",
+      "revision": 1,
+      "contentHash": "b8bad5c49e26862565164516b3c689f9407e8b861900914e2653025dba23796c",
+      "sizeBytes": 6517,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cfdab35c-5db2-490c-92fe-2f19740b0247",
+      "title": "dsh 插件安装失败排查｜marketingdashboard 案例与安装管线机制",
+      "description": "2026-11-24 GUI 安装 github:theBigGavin/marketingdashboard 失败的根因诊断，附 dsh 插件安装管线/回滚机制与排查入口，供后续插件安装排障复用。",
+      "status": "active",
+      "filename": "dsh-marketingdashboard-cfdab35c.md",
+      "relativePath": "documents/active/dsh-marketingdashboard-cfdab35c.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-49f17590-d7c3-462a-b284-bdf41383e13b"
+      ],
+      "createdAt": "2026-11-24T04:20:57.905Z",
+      "updatedAt": "2026-11-24T04:20:57.905Z",
+      "lastAccessedAt": "2026-12-03T08:38:11.271Z",
+      "revision": 1,
+      "contentHash": "75af0aa83e43ef5e7ac0cb12fa80491b312bd08e492dd60000e349f695dce371",
+      "sizeBytes": 3847,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "980d1b5a-dd7b-4695-9e61-669a3fceab19",
+      "title": "dsh web 旧内核浏览器黄灯排查与 polyfill 补丁｜信创机 UOS/飞腾/360",
+      "description": "信创机 360 浏览器 dsh web 黄灯\"连接不上\"的根因（连接层需 Chrome 116+/119+，UI 仅需 85+）、新 API 依赖清单、polyfill.js 垫片补丁与客户端兜底排查手册。",
+      "status": "active",
+      "filename": "dsh-web-polyfill-uos-360-980d1b5a.md",
+      "relativePath": "documents/active/dsh-web-polyfill-uos-360-980d1b5a.md",
+      "sourcePaths": [
+        "dshweb-debug"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a1755a05-5d1f-4572-a19e-b97951d76f21"
+      ],
+      "createdAt": "2026-11-24T08:18:44.909Z",
+      "updatedAt": "2026-11-24T08:18:44.909Z",
+      "lastAccessedAt": "2026-12-03T08:38:11.271Z",
+      "revision": 1,
+      "contentHash": "5662beee6d95b7a6adca78f44a837be34304a8d4bd5a5fa429b871250b2c3efc",
+      "sizeBytes": 5347,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "416613ee-f4b3-418b-8eb2-61427644802c",
+      "title": "江门版“搬家”段子：素材、史实依据与写法要求",
+      "description": "仿“广东版出生地”段子的江门（蓬江/潮连/良溪）创作素材：区划沿革时间线、对应关系、写法与“不够绕”返工要求",
+      "status": "active",
+      "filename": "document-416613ee.md",
+      "relativePath": "documents/active/document-416613ee.md",
+      "sourcePaths": [
+        "."
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6895bb23-e07b-4fc4-96ae-b958f570aed5"
+      ],
+      "createdAt": "2026-11-30T08:44:13.972Z",
+      "updatedAt": "2026-11-30T08:44:13.972Z",
+      "lastAccessedAt": "2026-11-30T08:44:13.972Z",
+      "revision": 1,
+      "contentHash": "a998cdae7d468d487572ba46c2a4cfbaa8d5104dfab3c7c1b0f0c10b0cbe46a5",
+      "sizeBytes": 6882,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e3938a7d-13e3-4881-8bc8-29d8aa0f3620",
+      "title": "dsh 0.2.3-alpha.3 升级事故复盘｜authenticatedUrl 断裂、systemd 重试风暴与安全升级流程",
+      "description": "2026-12-03 会话内自行升级 dsh 到 alpha.3 导致 dsh-web 崩溃 4 小时的根因链（第三方插件调用已移除的 connection.authenticatedUrl）、systemd 重试与端口冲突细节，以及可复用的升级/回滚/自检清单。",
+      "status": "active",
+      "filename": "dsh-0-2-3-alpha-3-authenticatedurl-systemd-e3938a7d.md",
+      "relativePath": "documents/active/dsh-0-2-3-alpha-3-authenticatedurl-systemd-e3938a7d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-afc1f21a-0b5d-49c0-9cdd-cd2ec57b3ac1"
+      ],
+      "createdAt": "2026-12-03T08:38:32.158Z",
+      "updatedAt": "2026-12-03T08:38:32.158Z",
+      "lastAccessedAt": "2026-12-03T08:38:32.158Z",
+      "revision": 1,
+      "contentHash": "51be4e0d462949517365234c9ab9477bc7767856bcb89948b1c24e38c2be89df",
+      "sizeBytes": 5894,
+      "memoryBodyIds": []
+    },
+    {
       "id": "e80d8e36-9cb2-5dcb-b16c-bcae612c7bf8",
       "title": "中创新航营商环境案例分析",
       "description": "中创新航江门基地项目落地发展案例及对优化营商环境的启示——配套前置、要素统筹、国资赋能（2026年7月）",
