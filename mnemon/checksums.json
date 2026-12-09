@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "c03aa21f6118fb7b338ccb1ade4fc82eb8fb88ae86c99fbd3dca8f53fa257396",
+    "payload/runtime/memories.json": "e75b1e33ae7dbb12320cf0ff61cacfb0090e8a95a6481b58d66d404f6fdd25d2",
     "payload/runtime/USER.md": "e4ed07789fc83df008f5008e26a11630f597f5f5c3222bd15a193cbdf7ebbd9e",
-    "payload/runtime/MEMORY.md": "942530a103a9409ce2abc98e6308e4efcd4e98dfd880de4d1324cecb0c679439",
-    "payload/documents/index.json": "9e56e20b3bba41bbfc6cd56d5273daefc7b03d6b72b0bd60c2cd008964e343d8",
+    "payload/runtime/MEMORY.md": "1996ddadcc3e1b9e57e3cf50975a1482f1cc6afc3d439f992517ddf58f1ac4a5",
+    "payload/documents/index.json": "e0ffd98a59ec3ff13dd96eb5b2ed05f25bbe88968bdb093c6f75268e89615e0c",
     "payload/documents/active/concept-gongwen-gangwei-guize-e2e3baba.md": "2847a85e944ab6c149714fe9923f4a94663524675f383235d273232f7463f392",
     "payload/documents/active/concept-guji-pdf-docx-e4808bc8.md": "41024f57e9b569d2a91f875fba5d25d41f65528edddde6811298b795eecf65ba",
     "payload/documents/active/concept-jiguan-wengao-fanshi-92058223.md": "4a1741a63b3e016980ce24fc8c16dfec5483c4bbf471dc1635106e6064305995",
@@ -105,7 +105,7 @@
     "payload/documents/active/document-54498886.md": "4fd5a5d08ff6e2743e29685be34c97225472e2101e4204357bfee2958d296ca4",
     "payload/documents/active/2026-a21488df.md": "7cb4dcb89a80689a42223ed13929fbf1ad246d65f59fc69817e91fd175055cf3",
     "payload/documents/active/2026-12-08-ca1d9c71.md": "619891a35f9a859e0f455ecf52438624a6b2a758ce127f0ed00091f220b9aca4",
-    "payload/data/.dsh-memory-bodies.json": "63fa33b59f6d86e70ae6e4e6af67567771a8ea6d60958c880170078998be6bd7",
-    "payload/data/default/mnemon.db": "a22532f54dc294813db433ef610177e67a54c9bd78b88d3a44ed3c12588a5aa2"
+    "payload/data/.dsh-memory-bodies.json": "9fdcaff3e5ac989ef0e1219448933d2af66e38798dfab9440433a81a969e7bae",
+    "payload/data/default/mnemon.db": "571c30dcfd5ea2a1a5a6f116b9839c295ebc3844f090dc94b95d1952d70f3717"
   }
 }
