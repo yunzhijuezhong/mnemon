@@ -1,6 +1,6 @@
 多模型并发出稿的路由经验（2026-11-30 实测）：子代理可用 7 条路由＝deepseek-account/deepseek-flash、xiaomi/mimo-v2.6-pro、qiniu/qiniu-conatus-free（免费模型易 429 限流，稍候重试即通）、readoncloud(AMD)/DeepSeek-V4.1-Flash、GLM-5.3-Flash、Hy4-flash、MiMo-V2.6-Flash、spark(讯飞星辰)/spark-x2.6，全部连通实测通过。opencode-go 线已下线（密钥已删，曾有 5 小时用量上限"读完任务书即零产出"怪症）；sensenova 不可用。并行派工时按配额上限给每批编号，先派配额敏感组。直连 API 出长稿注意：reasoning 模型会把 max_tokens 烧光在推理上致 content 为空（finish=length），AMD 网关的 Hy4-flash/GLM-5.3-Flash 三种关推理参数全不可用（enable_thinking 被静默忽略、reasoning_effort/thinking:{type:disabled} 一律 400 拒收），出长稿不可用；spark-x2.6 用 enable_thinking:false 即正常（39 秒出稿）；MiMo-V2.6-Flash 直连易幻觉输出工具调用当正文，prompt 须声明"直接输出正文文本，禁止工具调用"，并校验汉字数<200 判废。
 §
-DSH 模型配置（2026-11-30 现状）：默认模型＝deepseek-account/deepseek-flash（cordis.patch.yml 的 agent-default-model 条目）。loader 不监听配置文件，直接改 YAML 必须 systemctl --user restart dsh-web.service 才生效（GUI 里选模型经 configEditor 热更新）。新增模型三处齐备才生效：llm-pi-ai 的 providers 注册＋.credentials.yaml refs 放密钥（非环境变量）＋subagent-model-selection-settings 的 allowedModels 白名单。
+DSH 配置生效方式（2026-12-12 实证修正）：dsh-hmr 会监视 profile 的 cordis.patch.yml，改完数秒内自动重新组合、无需重启（新增 mcp-manager/server 连接器行实测即时挂载；.credentials.yaml 亦有 watcher，改完即热重载）。只有组合包/依赖清单变化才需 systemctl --user restart dsh-web.service。当前默认模型＝opencode-go/deepseek-v4.1-flash（agent-default-model 条目）。新增模型三处齐备才生效：llm-pi-ai 的 providers 注册＋.credentials.yaml refs 放密钥（非环境变量）＋subagent-model-selection-settings 的 allowedModels 白名单。
 §
 本机(UOS Desktop 20 Pro)：用户已授权在需要提权时使用 sudo 完成系统操作；sudo 密码不得写入记忆或任何文件，使用时向用户索取。
 §
@@ -19,3 +19,5 @@ dsh web 局域网访问环境（2026-12-03 起 node v26.14.0，旧 v24.22.2 目�
 会议小结篇幅偏好（2026-11-29用户纠正）：小结要短——形势号召段与收束段合并为一段、全段500字以内（此前2、3段合计超750字被要求精简）；会议小结正文宜控制在千字上下。
 §
 dsh-connect-lingxi 插件 0.0.20：详情页/胶囊三条路由硬编码 "loopback only"（仅接受 Host 为 localhost/127.x 的请求），dsh-web 只绑 19.121.41.140:3080（DSH 拒绝通配地址），故浏览器经局域网 IP 访问时灵犀卡片一律 403 空白（"—"）。2026-12-09 曾用 socat systemd 用户服务做回环转发解决，用户明确要求已删除，不换其他方案，现灵犀卡片在浏览器不可见属预期。其"每天自动签到"挂在服务端轮询 tick 里，readers=0（无页面在轮询）时定时器停转——即只有页面开着才会自动签；凭证在 ~/.dsh/lingxi-vault/accounts/（由浏览器 cookie 解密写入，wps_sid 有效期至 2027-12），状态在 ~/.dsh/dsh-connect-lingxi-state.json（autoCheckin=true，已启用账号 uid-1434329754）。
+§
+用户要求"派出多个模型/子代理"时，必须为每个子代理指定真正不同型号的模型（不同 provider/model），不能全部沿用当前主模型。

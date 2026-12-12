@@ -1,9 +1,9 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "e75b1e33ae7dbb12320cf0ff61cacfb0090e8a95a6481b58d66d404f6fdd25d2",
+    "payload/runtime/memories.json": "e51f4126f57218458d909c74f7f8c515c2d88850caa2e5c2beeddb899357081e",
     "payload/runtime/USER.md": "e4ed07789fc83df008f5008e26a11630f597f5f5c3222bd15a193cbdf7ebbd9e",
-    "payload/runtime/MEMORY.md": "1996ddadcc3e1b9e57e3cf50975a1482f1cc6afc3d439f992517ddf58f1ac4a5",
+    "payload/runtime/MEMORY.md": "8c60f704e2d92387b8392601c16ba89c3ab88d04e56cd986becfa4f36d4f9d9a",
     "payload/documents/index.json": "e0ffd98a59ec3ff13dd96eb5b2ed05f25bbe88968bdb093c6f75268e89615e0c",
     "payload/documents/active/concept-gongwen-gangwei-guize-e2e3baba.md": "2847a85e944ab6c149714fe9923f4a94663524675f383235d273232f7463f392",
     "payload/documents/active/concept-guji-pdf-docx-e4808bc8.md": "41024f57e9b569d2a91f875fba5d25d41f65528edddde6811298b795eecf65ba",

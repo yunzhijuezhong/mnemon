@@ -134,15 +134,15 @@
       }
     },
     {
-      "content": "DSH 模型配置（2026-11-30 现状）：默认模型＝deepseek-account/deepseek-flash（cordis.patch.yml 的 agent-default-model 条目）。loader 不监听配置文件，直接改 YAML 必须 systemctl --user restart dsh-web.service 才生效（GUI 里选模型经 configEditor 热更新）。新增模型三处齐备才生效：llm-pi-ai 的 providers 注册＋.credentials.yaml refs 放密钥（非环境变量）＋subagent-model-selection-settings 的 allowedModels 白名单。",
+      "content": "DSH 配置生效方式（2026-12-12 实证修正）：dsh-hmr 会监视 profile 的 cordis.patch.yml，改完数秒内自动重新组合、无需重启（新增 mcp-manager/server 连接器行实测即时挂载；.credentials.yaml 亦有 watcher，改完即热重载）。只有组合包/依赖清单变化才需 systemctl --user restart dsh-web.service。当前默认模型＝opencode-go/deepseek-v4.1-flash（agent-default-model 条目）。新增模型三处齐备才生效：llm-pi-ai 的 providers 注册＋.credentials.yaml refs 放密钥（非环境变量）＋subagent-model-selection-settings 的 allowedModels 白名单。",
       "target": "memory",
       "importance": "normal",
       "created_at": "2026-11-16T00:49:37.641Z",
-      "updated_at": "2026-11-30T00:04:36.024Z",
+      "updated_at": "2026-12-12T07:37:35.222Z",
       "origin": {
         "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9",
         "label": "lcy-PC",
-        "at": "2026-11-30T00:04:36.024Z"
+        "at": "2026-12-12T07:37:35.222Z"
       }
     },
     {
@@ -251,6 +251,18 @@
         "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9",
         "label": "lcy-PC",
         "at": "2026-12-09T03:25:11.173Z"
+      }
+    },
+    {
+      "content": "用户要求\"派出多个模型/子代理\"时，必须为每个子代理指定真正不同型号的模型（不同 provider/model），不能全部沿用当前主模型。",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-12-12T07:41:23.965Z",
+      "updated_at": "2026-12-12T07:41:23.965Z",
+      "origin": {
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9",
+        "label": "lcy-PC",
+        "at": "2026-12-12T07:41:23.965Z"
       }
     }
   ]
