@@ -1,0 +1,354 @@
+{
+  "format": "mnemonpack",
+  "version": 1,
+  "scope": "full",
+  "exportedAt": "2026-12-15T09:11:18.600Z",
+  "source": {
+    "plugin": "dsh-mnemon",
+    "pluginVersion": "0.5.68"
+  },
+  "components": [
+    "runtime",
+    "documents",
+    "memory-spaces"
+  ],
+  "summary": [
+    {
+      "component": "runtime",
+      "files": 3,
+      "bytes": 8311,
+      "items": 6
+    },
+    {
+      "component": "documents",
+      "files": 134,
+      "bytes": 879136,
+      "items": 133
+    },
+    {
+      "component": "memory-spaces",
+      "files": 2,
+      "bytes": 708901,
+      "items": 1
+    }
+  ],
+  "sync": {
+    "channel": "git",
+    "branch": "mnemon-sync",
+    "subdir": "mnemon/",
+    "pushedAt": "2026-12-15T09:11:18.600Z",
+    "machine": {
+      "id": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc",
+      "label": "wangxiaodeMacBook-Air.local",
+      "createdAt": "2026-12-13T02:31:54.657Z"
+    },
+    "tombstones": [
+      {
+        "target": "user",
+        "contentHash": "f4cb36959f19ceaac6e31fb81d76c9b416c204768cd78c172af5521876459ef3",
+        "deletedAt": "2026-12-07T08:59:31.371Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "066a9932535fa22c50ee75780aa78991c9f3f0b624f62f5c9cc7b64bd4840067",
+        "deletedAt": "2026-12-09T08:59:40.897Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "ac37dca4d37f8cfdb6e0f2db0a705945477fbf05dd1b27532323c58be193a3fd",
+        "deletedAt": "2026-12-09T08:59:40.897Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "e05baf8f66d5e6d03538ad9619131b47ff63382dfb41421c3f0cdeba376a924c",
+        "deletedAt": "2026-12-09T08:59:40.897Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "a71ae0f5ad4bdf7bd6fa76688961b1b2185c050a0743c110719da94998828f52",
+        "deletedAt": "2026-12-09T08:59:40.897Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "2fa2766131068e753bd410bbfbfb9c7d34c07ab4cfc589e690237ae92aa42f35",
+        "deletedAt": "2026-12-12T08:59:53.354Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "eb50e5a434a35513d9cf9756d3bc16202a3f33cb6a391a499d8f71ddb0771cd0",
+        "deletedAt": "2026-12-13T03:09:53.432Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "51c686fb5ec8e54a86b90be0d0546ba0aad0e21af9cf8a2c47efc836f6a5debd",
+        "deletedAt": "2026-12-13T03:09:53.432Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "129703edc288dd698614dac96f96d755eba520d84984071279eeee986f431804",
+        "deletedAt": "2026-12-13T03:09:53.432Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "e5399b61320be85163d6241a0b063e7453d32e4e7f01a906461a169b58a2008a",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "823aeeb9ba678582c0d9e5f354fec234fd1631493c7ef09b64f87c4e5b04c1ac",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "a6719f42bd87e40ad4e0fe97554b804c64e9a0eee77eecf6b7c339a178f76752",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "442634f1a4f90e90b111a2ec3d3f6f1baa99f6547fbb94dc9881e2a1cdd03ca6",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "6b2f857f980fe54f2d787029c13be60fbdc1bf577c145bbc4f2d4a173d5ee14a",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "8d9929a4c8ec918d3dfeb6f1b65879ee1934c9e33d57693185b84cfd208685e1",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "b2c1839ffc386da9ccc83b8e90a5acf2d5372f67535a55415d4ed4453017d25f",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "c04e34f7a1e74a17b9cbed53850c5ff36d67346c63bf8ebdcdee8645dfa87946",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "11f2a864e6654fd6ced25e9f329cd856d5f1df42c1c7384b704a63de79663087",
+        "deletedAt": "2026-12-13T03:23:24.974Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "0f58ad7a879499b8068af818ec8269f8f1414d9e372edcc81e1c0b8d54c14c69",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "1534488897f241b262a2f69341409b3081391c552aad121d2abbe94bf2145d32",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "541e90f66d55c702a199620786e75c0b59abf78915e8e7b4aae402786bb31712",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "71fa648916d0f623bc42aca58a70ae278f92a12b1490027fdc59dd3819abc6c3",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "a2e935c2aaed94d43702d263181de5067b697527c195f22a018889c4f17b4560",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "a7dc6def40e06eb0d4df86968fa03e092ff501472810b6c2273c2666e02073fb",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "c634945290e93cc0035871a8e851ca4d5fcd1cf819e38e2481ef567a79b9beeb",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "d7cc9c8f4bc8a3180d55eab4bff7b3db2a6c7a75279c69a7ded248aad8f5878f",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "dc8c94636e817653519ebc8e8ab349fc3ea68f15504a6aeb53381c865693893d",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "ebab5449e61a92d4abc30f993b030e0de0fa9a28fe75b0899234e544f21b3f28",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "89b9111e5428780f640f487bc2c96750d093637a8ca01070a5783ef8a2ca6866",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "05decfe4df4c30bfaf46aa2592c010e920113f1247b5dd6e65793967dc8f6a94",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "0e0eaaaa16408e29bf7c184381ac3c61a84d9b6a9823b4590c0c680493288b5a",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "de3986d772db88901e5f418bb6ee6dfc4c1d4c39a2024b6850d1e0612eb4488f",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "1264017c11edb36cadd75e93b810ef4000522bbba2ee09ada0079192be90e220",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "9abba1ab76d8510203c970c426eb4b06169d188faae7bc09a26791d2106bc44e",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "702630ed2defe6c1679d422eab7d68f3e438c7c05059cd7c087c5b889f30241f",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "c24d45ac7aa00905cd1af12d8c3130983686baf78d6278b2fee120715f6647e9",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "9a28e8d5149630e943b539664814bd36bc87f9ec4394fa1673deab3b47e7fc27",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "bfe2514658bec8fb79dccd4d37a818209b1420936378b81ed2642bcbd5db0a4b",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "5ff11e85357d9678f930a241f8d399dea4fcc69e6794c254cd4d2a1c14326e0d",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "memory",
+        "contentHash": "2871becc5fd2aae990afb8f3bc0a97cf9cf5c4f16c79c30d73424b530d2daa8e",
+        "deletedAt": "2026-12-13T09:00:11.309Z",
+        "machine": "330acc60-b004-4655-a1c5-a09b2ea7c3e9"
+      },
+      {
+        "target": "user",
+        "contentHash": "ebac6f06a6f1a3c2263ae2267b577c5447d8fba9fe6c2244f99eb3d743b73d3c",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "4646be999db5f9e09b9b4438e0f14c43cc322891c6db896eeca1ce130d4cc02d",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "38d1398d511233bf175be82109f9f76ac102dba5187edc9444b315994f2cb6da",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "bd877f558e96c6bcfb252edb82f3b325ba91d8fc1910428e97e0ef1a276fa113",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "b54762b05b0371d6914c54cb9dd5c796e928a2998e5708887dd1cb879184bd34",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "b20265ddf28a1a7bc13e2e4092bf474f85ea2155a6471c7ff5b787a524aaf1a1",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "80a3afd5f1e7f0d71b5af599c514cbe78d66a284f2bd61c598086adb001073eb",
+        "deletedAt": "2026-12-14T08:31:48.264Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "6462934e0c7f81d36a4f938c7ef17d82ef9b9f2ad17ff9ad2aa1b04bcfbed86c",
+        "deletedAt": "2026-12-15T09:11:18.598Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "user",
+        "contentHash": "e65076af19b5130493eb3874822973193e8517148876e93cc4fd97d3b03f99bb",
+        "deletedAt": "2026-12-15T09:11:18.598Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "0eece6728c89ce0529f562679e7cd365b6bdbb7e97edba3182037ccf92d1ddb5",
+        "deletedAt": "2026-12-15T09:11:18.598Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      },
+      {
+        "target": "memory",
+        "contentHash": "b904a5b4efe0f810518d78b08854c1cbb2402dd2042f96dbd113972a4cfe523b",
+        "deletedAt": "2026-12-15T09:11:18.598Z",
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc"
+      }
+    ]
+  }
+}

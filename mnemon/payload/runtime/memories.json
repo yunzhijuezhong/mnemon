@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "content": "王啸，江门市社科联社科普及部（学术规划部）副部长（2026-07 起，试用期一年），常驻江门，简体中文。综合文字岗：总结、讲话、调研、咨政、通知、方案；兼管社科规划、社科普及、侨都文化讲坛、社团登记。单位：主席杨林贵、副主席吕华海（审批链“呈华海同志审核，林贵同志审批”）、部长蔡俊彬；同事罗志坚、林雪纯；市委宣传部对口高钢华副部长。领导关系、籍贯生日、财经偏好见 Document《用户身份、关系与文稿偏好补充档案》。",
+      "target": "user",
+      "importance": "critical",
+      "created_at": "2026-11-07T05:09:42.000Z",
+      "updated_at": "2026-12-15T01:19:09.765Z",
+      "origin": {
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc",
+        "label": "wangxiaodeMacBook-Air.local",
+        "at": "2026-12-15T01:19:09.765Z"
+      }
+    },
+    {
+      "content": "文稿先读《社科联公文岗位规则》《机关文稿写作范式》；审核读《活动方案审核校对工作法》，咨政读《咨政报告写作要领》。格式：字体一般用“方正…_GBK”系列——标题用方正小标宋_GBK，一级标题（一、）用方正黑体_GBK，二级标题（（一））用方正楷体_GBK，正文用方正仿宋_GBK，行距29磅；A4页面，页边距上下2.54cm、左右3.18cm；页码居中；层级“一、（一）、1.、（1）”；报告“特此报告。”、请示“妥否，请批示。”；附件另起页；中文弯引号用方正仿宋_GBK 单独 run(hint=eastAsia)；西文数字 Times New Roman；数据可溯源、政治表述审慎；交付无占位符/旧稿残留；咨政批注逐条落实；docx 自检 color=auto、spacing=0。讲话/主持/简讯/总结对标蔡俊彬，写前读《蔡科文稿风格档案》；标题自创，结构“听懂、好记、能引用”，展望段宏观、删量化；跨地借鉴读《各地社科联公文风格图谱》，外地只作写法参照，江门品牌不新造。多AI并发出稿→人工择优/融合→审校，重要稿2—4轮；每轮只执行最新指令。古籍整理默认简体横排，繁简双版不主动做。",
+      "target": "user",
+      "importance": "critical",
+      "created_at": "2026-11-07T05:09:42.000Z",
+      "updated_at": "2026-12-15T03:56:58.574Z",
+      "origin": {
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc",
+        "label": "wangxiaodeMacBook-Air.local",
+        "at": "2026-12-15T03:56:58.574Z"
+      }
+    },
+    {
+      "content": "索引：专题/成稿/rollout 见《各专题与项目记忆索引》a25e9ff1；DSH 配置见《DSH 环境与配置备忘》483577ef；本次精简见《Mnemon…记录》f20b6eea。旧题先检索这些 Document。",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-11-07T05:09:42.000Z",
+      "updated_at": "2026-12-14T08:25:32.087Z",
+      "origin": {
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc",
+        "label": "wangxiaodeMacBook-Air.local",
+        "at": "2026-12-14T08:25:32.087Z"
+      }
+    },
+    {
+      "content": "改稿定稿按意见直接改并输出完整定稿，不逐条复述批注、不展示说明或计划；定稿后不主动总结/建议。讲话稿求现场感、分点前置动宾；二级标题独立成行不加句号；2000字内“下年计划”用“一是二是三是”；问题段先“取得较好成效，但仍存在短板”再分号连排；社团写全称；删琐碎量化。简讯三句骨架+一句补白（200字内），社团不逐一点名；会议小结千字上下，形势号召与收束合并、全段500字内。比稿只纠真错，往年程式化表述可沿用。录音转写默认校对成稿，不交原始识别稿。纪要前确认正式/内部。财经市场问答只给分析结论。多模型派工每个子代理不同 provider/model。",
+      "target": "user",
+      "importance": "critical",
+      "created_at": "2026-12-13T02:55:45.162Z",
+      "updated_at": "2026-12-14T08:25:27.591Z",
+      "origin": {
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc",
+        "label": "wangxiaodeMacBook-Air.local",
+        "at": "2026-12-14T08:25:27.591Z"
+      }
+    },
+    {
+      "content": "助手身份：DSH，不是 WPS 灵犀；“灵犀”只作历史来源/第三方应用名。",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-11-13T16:24:36.077Z",
+      "updated_at": "2026-12-14T08:25:33.370Z",
+      "origin": {
+        "machine": "2bd45b79-7689-4eeb-99ee-061a485c2675",
+        "label": "WANGPC",
+        "at": "2026-11-13T16:24:36.077Z"
+      }
+    },
+    {
+      "content": "办公材料交付：类似公文、计划表、工作总结等，一般只交付可编辑的docx，不必附PDF。",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-12-15T03:52:08.487Z",
+      "updated_at": "2026-12-15T03:52:08.487Z",
+      "origin": {
+        "machine": "bdb88a1e-c6c6-40db-91d7-a9a6dac538fc",
+        "label": "wangxiaodeMacBook-Air.local",
+        "at": "2026-12-15T03:52:08.487Z"
+      }
+    }
+  ]
+}
